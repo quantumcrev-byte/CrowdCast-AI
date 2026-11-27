@@ -81,3 +81,76 @@ st.write(
     "monitor crowd density, predict crowd "
     "trends and receive early warnings."
 )
+
+st.markdown("""
+<style>
+
+/* Main Background */
+.stApp {
+    background: linear-gradient(135deg, #071629, #102B46);
+    color: #EAF7FF;
+}
+
+/* Main Content */
+.block-container {
+    padding-top: 2rem;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #35E0D0 !important;
+    font-weight: 700;
+}
+
+/* Paragraphs */
+p, label {
+    color: #D6EAF5 !important;
+}
+
+/* Metric Cards */
+[data-testid="stMetric"] {
+    background: linear-gradient(135deg, #123653, #164B62);
+    padding: 22px;
+    border-radius: 15px;
+    border: 1px solid #20CFC2;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Metric Values */
+[data-testid="stMetricValue"] {
+    color: #35E0D0 !important;
+    font-weight: bold;
+}
+
+/* Progress Bar */
+.stProgress > div > div > div {
+    background-color: #20DCCB;
+}
+
+/* Info Boxes */
+.stAlert {
+    background-color: #123653;
+    border-radius: 12px;
+}
+
+/* Buttons */
+.stButton > button {
+    background: #13B8AE;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+.stButton > button:hover {
+    background: #087F83;
+    color: white;
+}
+
+/* Divider */
+hr {
+    border-color: #20CFC2;
+}
+
+</style>
+""", unsafe_allow_html=True)
